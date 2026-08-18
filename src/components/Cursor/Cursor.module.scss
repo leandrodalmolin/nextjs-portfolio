@@ -1,0 +1,15 @@
+@import "@/styles/_mixins.scss";
+@import "@/styles/_variables.scss";
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  pointer-events: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: white;
+  mix-blend-mode: difference;
+  opacity: 0;
+}
